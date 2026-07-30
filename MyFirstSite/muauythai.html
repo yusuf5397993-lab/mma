@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MMA News</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:url("background.png") center center/cover no-repeat fixed;
+    color:white;
+}
+
+.overlay{
+    background:rgba(0,0,0,.45);
+    min-height:100vh;
+}
+
+/* Верхнее меню */
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    padding:25px;
+    background:rgba(0,0,0,.65);
+    backdrop-filter:blur(8px);
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:red;
+}
+
+/* Главная часть */
+
+.hero{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:80vh;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:80px;
+    text-shadow:0 0 15px black;
+}
+
+.hero p{
+    font-size:28px;
+    margin-top:20px;
+    text-shadow:0 0 10px black;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<nav>
+
+<a href="mma/index.html">MMA</a>
+
+<a href="kickboxing/index.html">Kickboxing</a>
+
+<a href="boxing/index.html">Boxing</a>
+
+<a href="muaythai/index.html">Muay Thai</a>
+
+<a href="judo/index.html">Judo</a>
+
+<a href="bjj/index.html">BJJ</a>
+
+</nav>
+
+<div class="hero">
+
+<h1>MMA NEWS</h1>
+
+<p>Последние новости мира единоборств</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
